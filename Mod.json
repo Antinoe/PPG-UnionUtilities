@@ -1,0 +1,17 @@
+{
+  "Name": "Union Test",
+  "Author": "Antinous",
+  "Description": "",
+  "ModVersion": "1.0",
+  "GameVersion": "1.27",
+  "ThumbnailPath": "",
+  "EntryPoint": "Starter.Mod",
+  "Tags": [],
+  "Scripts": [
+    "Starter.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}
